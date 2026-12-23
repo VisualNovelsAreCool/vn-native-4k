@@ -1,0 +1,23 @@
+REWRITE+ - RewriteUpscale
+=========================
+
+Made for: SiglusEngine_SteamEN.exe (Steam with the Salvation Project patch). Tested on one PC with a 3840x2160 screen.
+
+INSTALL
+1. Close the game.
+2. Copy d3d9.dll into the game folder, next to SiglusEngine_SteamEN.exe.
+   If a d3d9.dll is already there, it belongs to another mod: keep a copy of it first.
+3. Start the game. Use full screen for the 4K picture.
+
+If nothing looks different: right-click d3d9.dll > Properties, tick "Unblock" if it is there, and check that the file is
+next to SiglusEngine_SteamEN.exe.
+
+KEYS
+F9 / F10 / F8 / F12
+The full list and all settings are in the README on the project page.
+
+REMOVE
+Close the game, then delete d3d9.dll and every file whose name starts with RewriteUpscale from the game folder.
+The mod changes no game file and no save.
+
+The licenses folder has the licenses of the code used in this file.

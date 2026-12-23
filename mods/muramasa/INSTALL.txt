@@ -1,0 +1,23 @@
+FULL METAL DAEMON MURAMASA - MuramasaUpscale
+============================================
+
+Made for: muramasa_en_GOG.exe (GOG, English, 1.04). Tested on one PC with a 3840x2160 screen.
+
+INSTALL
+1. Close the game.
+2. Copy d3d11.dll into the game folder, next to muramasa_en_GOG.exe.
+   If a d3d11.dll is already there, it belongs to another mod: keep a copy of it first.
+3. Start the game. In the launcher keep Screen Mode on Windowed.
+
+If nothing looks different: right-click d3d11.dll > Properties, tick "Unblock" if it is there, and check that the file is
+next to muramasa_en_GOG.exe.
+
+KEYS
+F9 / F10 / F8 / F6
+The full list and all settings are in the README on the project page.
+
+REMOVE
+Close the game, then delete d3d11.dll and every file whose name starts with MuramasaUpscale from the game folder.
+The mod changes no game file and no save.
+
+The licenses folder has the licenses of the code used in this file.

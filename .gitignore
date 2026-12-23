@@ -1,0 +1,5 @@
+build/
+shaders_gen.h
+__pycache__/
+*.log
+*.cache

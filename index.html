@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sharp visual novels in 4K</title>
+<meta name="description" content="Small drop-in mods that run seven old visual novels at your screen's real resolution, with truly sharp text.">
+<style>
+:root{color-scheme:dark;--deep:#082c34;--sea:#0f4a55;--ink:#fff;--soft:#b9d6da;--hot:#ff8a73}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--deep);color:var(--ink);font:17px/1.55 "Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,4.4vw,52px)}h2{font-size:clamp(28px,3vw,38px);margin-bottom:28px}
+p{margin:0}a{color:var(--hot);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.band{padding:clamp(40px,6vw,84px) max(5vw,16px)}.band>*{max-width:1240px;margin-inline:auto}
+.sea{background:var(--sea)}
+
+#cmp{position:relative;height:clamp(230px,30vw,430px);overflow:hidden;background:#000;--x:50%}
+#cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:0 50%;user-select:none}
+#after{clip-path:inset(0 0 0 var(--x))}
+#cmp::after{content:"";position:absolute;inset:0 auto 0 var(--x);width:4px;margin-left:-2px;background:var(--hot)}
+#knob{position:absolute;left:var(--x);top:50%;width:52px;height:52px;margin:-26px;border-radius:50%;background:var(--hot);z-index:1;display:grid;place-items:center}
+#knob svg{width:28px}
+#cmp input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;z-index:2;touch-action:pan-y}
+#cmp:focus-within #knob{outline:3px solid #fff;outline-offset:3px}
+.tag{position:absolute;top:16px;background:var(--deep);padding:5px 14px;font-size:15px;border-radius:4px}
+.tag.l{left:16px}.tag.r{right:16px}
+
+.box{position:relative;width:min(1100px,92vw);margin:-10px auto 0;background:var(--sea);border:2px solid var(--soft);border-radius:14px;padding:44px clamp(20px,4vw,52px) 38px;z-index:3}
+.name{position:absolute;top:-22px;left:clamp(16px,3vw,40px);background:var(--hot);color:#2a0d07;font-weight:600;padding:7px 22px;border-radius:8px}
+.box p{margin-top:14px;max-width:62ch;color:#e3f0f2;font-size:18px}
+.next{position:absolute;right:24px;bottom:16px;width:18px;animation:bob 1.2s ease-in-out infinite alternate}
+@keyframes bob{to{transform:translateY(6px)}}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;padding:26px 16px 0}
+.tabs button{font:inherit;font-size:16px;min-height:44px;padding:8px 18px;border-radius:8px;border:2px solid var(--sea);background:none;color:var(--soft);cursor:pointer}
+.tabs button:hover{border-color:var(--soft)}
+.tabs button[aria-pressed=true]{background:#fff;border-color:#fff;color:var(--deep);font-weight:600}
+.note{text-align:center;color:var(--soft);font-size:15px;padding:14px 16px 0}
+
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.three h3{font-size:21px;margin:0 0 6px;line-height:1.25}.three p{color:#d5e7ea}
+ol.three{list-style:none;padding:0;margin-block:0;counter-reset:n}
+ol.three li::before{counter-increment:n;content:counter(n);display:block;font:700 64px/1 "Palatino Linotype",Georgia,serif;color:var(--hot);margin-bottom:10px}
+.games{list-style:none;padding:0;margin-block:0}
+.games li{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1.5fr) minmax(0,.9fr) auto;gap:8px 28px;align-items:center;padding:18px 0;border-top:1px solid #2b6a76}
+.games b{font-size:20px;line-height:1.25}.games span{color:#d5e7ea}
+.games a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 20px;background:var(--hot);color:#2a0d07;font-weight:600;border-radius:8px;text-decoration:none}
+.games a:hover{background:#fff}
+.plain{padding-left:1.1em;margin-block:0;columns:2;column-gap:56px}.plain li{break-inside:avoid;margin-bottom:14px;color:#e3f0f2}.plain li::marker{color:var(--hot)}
+footer{color:var(--soft);font-size:15px}footer p+p{margin-top:8px}
+@media(max-width:760px){.three{grid-template-columns:minmax(0,1fr)}.games li{grid-template-columns:minmax(0,1fr)}.games a{justify-self:start}.plain{columns:1}.box{padding-top:38px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <div id="cmp">
+    <img id="before" src="page/rewrite-before.png" alt="The original game: soft, blurry text">
+    <img id="after" src="page/rewrite-after.png" alt="With the mod: the same text, sharp">
+    <span class="tag l">Original</span><span class="tag r">With the mod</span>
+    <div id="knob" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none" stroke="#2a0d07" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 7 3 14l7 7M18 7l7 7-7 7"/></svg></div>
+    <input id="slide" type="range" min="0" max="100" value="50" step="0.1" aria-label="Slide between the original and the mod">
+  </div>
+  <div class="box">
+    <div class="name">vn-native-4k</div>
+    <h1>Old visual novels, sharp on a 4K screen</h1>
+    <p>Small mods that make the game itself draw at your screen's real resolution. The text is not enlarged. It is drawn again, by the game's own font.</p>
+    <svg class="next" viewBox="0 0 18 12" fill="#ff8a73" aria-hidden="true"><path d="M0 0h18L9 12z"/></svg>
+  </div>
+  <div class="tabs" id="tabs" role="group" aria-label="Choose a game to compare"></div>
+  <p class="note">Drag the picture to compare. These are close-ups from a 4K screen.</p>
+</header>
+
+<main>
+<section class="band">
+  <h2>What the mods do</h2>
+  <div class="three">
+    <div><h3>Text is really sharp</h3><p>Every letter is drawn new at full size, in the same place and the same colours as before.</p></div>
+    <div><h3>Art gets a clean upscale</h3><p>Pictures go through AMD FSR 1.0. You can switch filters and sharpness while you play. BLACK SHEEP TOWN gets sharp text only.</p></div>
+    <div><h3>Your game stays as it was</h3><p>Each mod is one file next to the game. No game file is changed. Delete the mod and it is gone.</p></div>
+  </div>
+</section>
+
+<section class="band sea" id="games">
+  <h2>Seven games so far</h2>
+  <ul class="games" id="list"></ul>
+</section>
+
+<section class="band">
+  <h2>Installing takes a minute</h2>
+  <ol class="three">
+    <li><h3>Download the zip</h3><p>Pick the one for your game, and check that you have the version it was made for.</p></li>
+    <li><h3>Copy the DLL</h3><p>Put it in the folder with the game's exe.</p></li>
+    <li><h3>Start the game</h3><p>The first start takes a few seconds longer. The keys and settings are on the page of each game.</p></li>
+  </ol>
+</section>
+
+<section class="band sea">
+  <h2>Good to know</h2>
+  <ul class="plain">
+    <li>Tested on one PC only: Windows 11, 3840x2160, RTX 3080. Other screens should work, but are not tested.</li>
+    <li>Painted words and art can only be upscaled. No filter adds detail that was never there.</li>
+    <li>Each mod checks the game first. With a different version, sharp text should turn itself off instead of crashing.</li>
+    <li>Antivirus programs can warn about unknown DLLs that a game loads. The full source and checksums are here, so you can check them or build your own.</li>
+    <li>You need your own copy of the game. There are no game files or translations here.</li>
+    <li>Some of these games are for adults only (18+).</li>
+  </ul>
+</section>
+</main>
+
+<footer class="band">
+  <p>The mods were written with Claude (AI) and tried out in the games. Free to use under the MIT license.</p>
+  <p>This is a fan project, not connected to the makers of the games. The games and the pictures from them belong to their owners.</p>
+</footer>
+
+<script>
+{
+const shots=[['rewrite','Rewrite+'],['shell','The Shell'],['rancex','Rance X','50% 28%'],['muramasa','Muramasa'],['henpri','Hentai Prison'],['bst','BLACK SHEEP TOWN']];
+const games=[
+['Rance X','rance-x','English-patched version','Text and art','RanceX4K.zip'],
+['Rance IX','rance-ix','English version','Text and art','RanceUpscale.zip'],
+['Full Metal Daemon Muramasa','muramasa','GOG, English, 1.04','Text and art','MuramasaUpscale.zip'],
+['Hentai Prison','hentai-prison','English version','Text and art','HenpriUpscale.zip'],
+['The Shell Part I: Inferno','the-shell','GOG','Text and art','ShellUpscale.zip'],
+['Rewrite+','rewrite-plus','Steam, with the Salvation Project patch','Text and art','RewriteUpscale.zip'],
+['BLACK SHEEP TOWN','black-sheep-town','Steam','Text only','BstText.zip']];
+const $=i=>document.getElementById(i),cmp=$('cmp');
+// On GitHub Pages the address tells us the repository; opened from a folder, the buttons go to the game's page instead.
+const m=location.hostname.match(/^([\w-]+)\.github\.io$/),repo=m&&`https://github.com/${m[1]}/${location.pathname.split('/')[1]}`;
+const show=n=>{const s=shots[n];for(const k of['before','after']){$(k).src=`page/${s[0]}-${k}.png`;$(k).style.objectPosition=s[2]||'0 50%'}
+[...$('tabs').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===n))};
+$('tabs').innerHTML=shots.map(s=>`<button type="button">${s[1]}</button>`).join('');
+[...$('tabs').children].forEach((b,i)=>b.onclick=()=>show(i));show(0);
+$('slide').oninput=e=>cmp.style.setProperty('--x',e.target.value+'%');
+$('list').innerHTML=games.map(g=>`<li><b>${g[0]}</b><span>${g[2]}</span><span>${g[3]}</span>${repo?`<a href="${repo}/releases/latest/download/${g[4]}">Download</a>`:`<a href="mods/${g[1]}/README.md">Read more</a>`}</li>`).join('');
+}
+</script>
+</body>
+</html>
