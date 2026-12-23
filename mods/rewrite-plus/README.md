@@ -1,8 +1,13 @@
 # RewriteUpscale: native 4K for Rewrite+ (Steam, SiglusEngine)
 
-A drop-in `d3d9.dll` for **Rewrite+** with the Salvation Project patch. Game files stay untouched.
+A drop-in `d3d9.dll` for **Rewrite+** with the [Salvation Project](https://www.ayin-yesh.org/rpdownload) patch. Game files stay
+untouched.
 
-![Text, original and mod](pictures/text.png)
+> **Version:** ✅ made for and tested with the English Steam version **plus the Salvation Project patch**. ❔ Plain English Steam
+> should work too, because the patch does not change the exe, but it is not tested. ⚠️ With a Japanese version, sharp text would
+> probably turn itself off.
+
+![The game with the mod, and one line enlarged: original and with the mod](../../docs/pictures/hero.jpg)
 
 ## What it does
 

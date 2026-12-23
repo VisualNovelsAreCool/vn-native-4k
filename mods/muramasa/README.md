@@ -3,9 +3,9 @@
 A drop-in `d3d11.dll` for the English GOG release of *Full Metal Daemon Muramasa* (v1.04,
 `muramasa_en_GOG.exe`). The game files are not modified.
 
-![Text, original and mod](pictures/text.png)
+> **Languages:** ✅ English, GOG version 1.04. ❌ The Japanese game is a different program. This mod is not made for it.
 
-![Art, original and mod](pictures/art.png)
+![The game with the mod, and one line enlarged: original and with the mod](pictures/compare.jpg)
 
 There is also a bigger [HD patch](https://github.com/GGouda/Full-Metal-Daemon-Muramasa-HD-Patch) by someone else with
 AI-upscaled art. It uses a `d3d11.dll` too, so use one or the other.
@@ -59,7 +59,7 @@ Windows or your antivirus may warn about a small unknown DLL that a game loads. 
 |---|---|
 | F9 / Shift+F9 | Next / previous art filter (saved to the ini) |
 | F10 / Shift+F10 | Sharpening +10% / -10% (wraps around) |
-| F8 | Compare: show the unmodded art and text (toggle) |
+| F8 | Compare: show the unmodded text and art (toggle). The art looks blockier here than in the real game without the mod |
 | F6 | On-screen messages on/off (saved to the ini) |
 | Shift (held while clicking Start Game) | Watch the intro this time |
 | F7 | (Verbose=1 only) log every draw of one frame, for debugging |

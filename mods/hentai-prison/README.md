@@ -5,9 +5,11 @@ A drop-in `d3d11.dll` for **Hentai Prison (HENPRI.exe, Artemis engine, 64-bit)**
 font at that resolution, and painted 2D art is upscaled with FSR 1.0 or Lanczos. It runs as a
 borderless window. No game files are changed.
 
+> **Languages:** ✅ English. ❔ Japanese and Chinese are in the same game and should work, but they are not tested.
+>
 > The game is for adults (18+). This page shows harmless pictures only.
 
-![Text, original and mod](pictures/backlog.png)
+![The game with the mod, and one line enlarged: original and with the mod](pictures/compare.jpg)
 
 | Feature | What you get |
 |---|---|

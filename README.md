@@ -2,30 +2,99 @@
 
 # vn-native-4k
 
-**Old visual novels, sharp on a 4K screen**
+**Visual novels with truly sharp text on a 4K screen**
 
-Small mods that make the game itself draw at your screen's real resolution.<br>
-The text is not enlarged. It is drawn again, by the game's own font.
+Small mods for seven games. The text is not upscaled. The game draws it again, at your screen's full resolution.
 
-[Download](#games) · [Why](#why) · [Make your own with an AI](docs/make-your-own.md)
+[Download](#games) · [What each mod does](#what-each-mod-does) · [Why it matters](#why-it-matters-for-visual-novels) · [Not just an upscaler](#not-just-an-upscaler) · [Make your own](docs/make-your-own.md)
 
-<img src="docs/pictures/closeup.png" alt="Close-ups of text in Rewrite+, The Shell and BLACK SHEEP TOWN. Left: the original, soft. Right: with the mod, sharp." width="830">
+<img src="docs/pictures/hero.jpg" alt="Rewrite+ with the mod. Below, one line enlarged: soft in the original, sharp with the mod." width="830">
 
-<sub>Close-ups from a 4K screen: Rewrite+, The Shell, BLACK SHEEP TOWN</sub>
+<sub>Rewrite+ on a 4K screen</sub>
 
 </div>
 
+## Why it matters for visual novels
+
+A visual novel is mostly reading, often for dozens of hours. But many were made for 1280x720. On a 4K screen, that is one real
+dot for every nine your screen can show. The other eight are filled in by stretching, so every letter gets a soft, blurry edge.
+
+With these mods:
+
+- **Text is as sharp as your screen allows,** like in a good e-reader. Names, story text, backlog and most menus.
+- **It still looks like the same game.** Same font, colours and outlines, and the lines sit where they did before.
+- **Reading and skipping stay fast.**
+- **Art looks cleaner too.** Backgrounds and characters are upscaled with AMD FSR 1.0 (not in BLACK SHEEP TOWN).
+- **Small comforts,** depending on the game: skipping the logos at the start, hiding false error messages, borderless full
+  screen, a screenshot key. [See the full list](#what-each-mod-does).
+
+## More examples
+
+<img src="mods/rance-x/pictures/adventure.jpg" alt="Rance X, first adventure. Two spots enlarged: soft in the original, sharp with the mod." width="830">
+
+<sub>Rance X, a new game</sub>
+
+<img src="mods/muramasa/pictures/compare.jpg" alt="Full Metal Daemon Muramasa, first scene. Text and a helmet enlarged, original and with the mod." width="830">
+
+<sub>Full Metal Daemon Muramasa, a new game. The text gets sharp. The art gets cleaner edges, but no new detail.</sub>
+
+More pictures are on the page of each game.
+
 ## Games
 
-| Game | Made for | Download |
-|---|---|---|
-| **[Rance X](mods/rance-x/)** | `Rance10.exe`, 1.04 with this [English patch](https://github.com/narwalstonesun/rance10-english) | [RanceX4K.zip](../../releases/latest/download/RanceX4K.zip) |
-| **[Rance IX](mods/rance-ix/)** | `Rance9.exe`, English | [Rance9Upscale.zip](../../releases/latest/download/Rance9Upscale.zip) |
-| **[Full Metal Daemon Muramasa](mods/muramasa/)** | `muramasa_en_GOG.exe`, GOG, English, 1.04 | [MuramasaUpscale.zip](../../releases/latest/download/MuramasaUpscale.zip) |
-| **[Hentai Prison](mods/hentai-prison/)** | `HENPRI.exe`, English | [HenpriUpscale.zip](../../releases/latest/download/HenpriUpscale.zip) |
-| **[The Shell Part I: Inferno](mods/the-shell/)** | `TheShell.exe`, GOG | [ShellUpscale.zip](../../releases/latest/download/ShellUpscale.zip) |
-| **[Rewrite+](mods/rewrite-plus/)** | `SiglusEngine_SteamEN.exe`, Steam with the Salvation Project patch | [RewriteUpscale.zip](../../releases/latest/download/RewriteUpscale.zip) |
-| **[BLACK SHEEP TOWN](mods/black-sheep-town/)** (text only) | `Bst.exe`, Steam | [BstText.zip](../../releases/latest/download/BstText.zip) |
+| Game | English | Japanese | Played with the mod | Download |
+|---|---|---|---|---|
+| **[Rance X](mods/rance-x/)** | ✅ 1.04 with this [English patch](https://github.com/narwalstonesun/rance10-english) | ❔ should work | playing now | [RanceX4K.zip](../../releases/latest/download/RanceX4K.zip) |
+| **[Rance IX](mods/rance-ix/)** | ✅ `Rance9.exe` | ⚠️ text may stay soft | **whole game** | [Rance9Upscale.zip](../../releases/latest/download/Rance9Upscale.zip) |
+| **[Full Metal Daemon Muramasa](mods/muramasa/)** | ✅ GOG 1.04 | ❌ not made for it | quick look | [MuramasaUpscale.zip](../../releases/latest/download/MuramasaUpscale.zip) |
+| **[Hentai Prison](mods/hentai-prison/)** | ✅ `HENPRI.exe` | ❔ should work | quick look | [HenpriUpscale.zip](../../releases/latest/download/HenpriUpscale.zip) |
+| **[The Shell Part I: Inferno](mods/the-shell/)** | ✅ GOG | ❔ should work | quick look | [ShellUpscale.zip](../../releases/latest/download/ShellUpscale.zip) |
+| **[Rewrite+](mods/rewrite-plus/)** | ✅ Steam with the [Salvation Project](https://www.ayin-yesh.org/rpdownload) | ⚠️ text may stay soft | quick look | [RewriteUpscale.zip](../../releases/latest/download/RewriteUpscale.zip) |
+| **[BLACK SHEEP TOWN](mods/black-sheep-town/)** | ✅ Steam with an English fan patch | ❔ should work | quick look | [BstText.zip](../../releases/latest/download/BstText.zip) |
+
+✅ tested · ❔ not tested, but there is a good reason to think it works · ⚠️ not tested, sharp text probably turns itself off ·
+❌ don't expect it to work
+
+- **Rance X:** the code the mod needs is the same in the Japanese exe.
+- **Hentai Prison, The Shell:** all languages, Chinese too, are in the same game, so the mod is loaded either way.
+- **Rewrite+:** made for the **Salvation Project version**. That patch doesn't change the exe, so plain English Steam should work
+  too, but that is not tested.
+- **BLACK SHEEP TOWN:** the mod changes how the game engine draws letters, not one language.
+- **Played with the mod:** I finished Rance IX with it. I'm playing Rance X now. The others only got a quick look, so they may
+  still have bugs.
+
+## What each mod does
+
+| | Rance X | Rance IX | Mura&shy;masa | Hentai Prison | The Shell | Rewrite+ | BLACK SHEEP TOWN |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| Sharp text at full resolution | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| The game's own picture size | 1920x1080 | 1280x720 | 1024x576 | 1600x900 | 1280x720 | 1280x720 | |
+| ...now drawn at your screen's size | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | |
+| Better art (FSR 1.0 and 5 other filters, sharpening) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | |
+| **Skips the logos at the start** | | | ✅ | ✅ | ✅ | ✅ | |
+| **Hides false error messages** | | | | | | ✅ | |
+| Borderless full screen | ✅ | | ✅ | ✅ | ✅ | | |
+| No longer minimizes when you click another window | | | | | | | ✅ |
+| Key to compare with the original | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | |
+| Screenshot key | | ✅ | | | | ✅ | |
+| Frame limit, for a cooler and quieter PC | | ✅ | | | | ✅ | |
+| Not blurred by Windows display scaling | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | |
+
+An empty box means the mod adds nothing there. The game may still have its own option, such as full screen in Rance IX and
+Rewrite+.
+
+- **Skipping the start:** Muramasa goes from about 40 seconds to 3, Hentai Prison takes about 1 and The Shell about 2. Rewrite+
+  runs its logos 10 times faster. In Muramasa, a new opening still plays once. Hold Shift to watch the start (not in Rewrite+,
+  where a setting turns the skip off).
+- **Error messages:** the Salvation Project version of Rewrite+ looks for a few pictures and a video that don't exist and shows
+  warnings. The game is fine without them, so the mod hides those warnings, and only those.
+- **Rance IX:** the 3D battles are really drawn in 4K too, with clearer ground textures at an angle.
+- **Rance X:** the mod has no frame limit, so turn on V-sync in the game's settings.
+- **Muramasa:** the game itself offers 1920x1080 at most. Don't combine this mod with the
+  [HD patch](https://github.com/GGouda/Full-Metal-Daemon-Muramasa-HD-Patch), because both use the same DLL name.
+- Everything can be changed or turned off in a small settings file next to the game. The page of each game lists it all.
+
+## Install and remove
 
 **Install:** copy the DLL from the zip next to the game's exe and start the game. If a DLL with that name is already there,
 keep a copy of it first.<br>
@@ -36,15 +105,19 @@ keep a copy of it first.<br>
 > Some of these games are for adults (18+). There are no game files, translations or explicit pictures here. You need your own
 > copy of the game.
 
-## Why
+## Not just an upscaler
 
 I made these because I felt they were missing. Tools like [Magpie](https://github.com/Blinue/Magpie) are great and work with
-almost any game, but they only get the finished picture. The letters in it are already small, so the tool has to guess the
-rest. These mods work inside the game, so the letters are drawn big from the start.
+almost any game, but they only get the finished picture. The letters in it are already small, so even a good filter has to guess
+what the edges looked like. These mods work inside the game and draw the letters big from the start.
 
-<img src="docs/pictures/letters.png" alt="A tool gets a small letter, enlarges it and has to guess the edges. These mods take the shape from the game's font and draw it at full size, so it is sharp." width="830">
+<img src="docs/pictures/three-ways.png" alt="The same line three times. Original: soft. Upscaler: harder but rough edges. These mods: clean and sharp." width="830">
 
-<sub>The drawing uses a simple filter. Magpie's better ones look sharper than this, but they still have to guess.</sub>
+<sub>One line from The Shell, enlarged. The middle one is the game's own small picture put through FSR 1.0, one of the filters in
+Magpie. Its other filters look different, but they also start from the small letters.</sub>
+
+**What the mods can't do:** pictures, and words painted into pictures, can only be upscaled. No mod for your game? Magpie is a
+good choice, or [make your own](docs/make-your-own.md).
 
 ## Make your own
 
@@ -56,10 +129,9 @@ These mods were written by an AI and tried out in the games by a person. You can
 ## Good to know
 
 - Tested on one PC only: Windows 11, 3840x2160, RTX 3080.
-- Rance IX was played all the way through with the mod. Rance X is being played now. The others only got a quick look, so
-  they may still have bugs.
 - With a different version of a game, sharp text should turn itself off instead of crashing.
-- Words painted into pictures can only be upscaled, so they stay softer.
+- "Original" in the pictures is the game without the mod for Rance X, Muramasa and BLACK SHEEP TOWN. For Hentai Prison, The
+  Shell and Rewrite+ it is the mod's own compare key, which is very close to it.
 - Antivirus programs can warn about unknown DLLs. The full source is here, and [`CHECKSUMS.txt`](CHECKSUMS.txt) has the SHA-256
   of every download.
 

@@ -21,7 +21,7 @@ def scan(name, data, license_text=False):
                 k = low.find(w)
                 if k >= 0:
                     found.add("word at %d" % k)
-            if not license_text and not name.endswith(".png"):   # picture data is random bytes; licenses name their own authors
+            if not license_text and not name.endswith((".png", ".jpg")):   # picture data is random bytes; licenses name their own authors
                 found |= {m.group() for m in PATTERN.finditer(t) if not ALLOWED.search(m.group())}
     if name.endswith(".png"):
         o, chunks = 8, set()
@@ -29,6 +29,12 @@ def scan(name, data, license_text=False):
             chunks.add(data[o + 4:o + 8].decode()); o += 12 + int.from_bytes(data[o:o + 4], "big")
         if chunks - {"IHDR", "IDAT", "IEND", "PLTE"}:
             found.add("picture metadata %s" % sorted(chunks))
+    if name.endswith(".jpg"):
+        o, parts = data.index(b"\xff\xd8") + 2, set()
+        while data[o + 1] != 0xDA:   # up to the picture data
+            parts.add(data[o + 1]); o += 2 + int.from_bytes(data[o + 2:o + 4], "big")
+        if parts - {0xE0, 0xDB, 0xC0, 0xC2, 0xC4, 0xDD} or not data.endswith(b"\xff\xd9"):
+            found.add("picture metadata %s" % sorted(map(hex, parts)))
     if name.endswith(".dll"):
         p = pefile.PE(data=data)
         if p.FILE_HEADER.TimeDateStamp or p.DIRECTORY_ENTRY_EXPORT.struct.TimeDateStamp: found.add("build time")

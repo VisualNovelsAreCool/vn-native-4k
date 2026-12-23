@@ -2,6 +2,9 @@
 
 A drop-in mod: one file, `d3d11.dll`, next to `Rance10.exe`. No game file is changed.
 
+> **Languages:** ✅ English, tested with version 1.04 and this [English patch](https://github.com/narwalstonesun/rance10-english).
+> ❔ Japanese should work too, because the code the mod needs is the same in the original exe, but it is not tested.
+>
 > The game is for adults (18+). This page shows harmless pictures only.
 
 | | Original | With the mod |
@@ -10,6 +13,12 @@ A drop-in mod: one file, `d3d11.dll`, next to `Rance10.exe`. No game file is cha
 | Text | enlarged, soft | drawn by the game's own font at 4K |
 | Art | enlarged with bicubic | FSR 1.0 upscaling plus light sharpening |
 | Window | remembers window or full screen | starts borderless full screen |
+
+![First adventure, two spots enlarged: original and with the mod](pictures/adventure.jpg)
+
+![First story scene, text enlarged: original and with the mod](pictures/story.jpg)
+
+![Squad cards, one card enlarged: original and with the mod](pictures/cards.jpg)
 
 ![Title screen, original and mod](pictures/title.png)
 

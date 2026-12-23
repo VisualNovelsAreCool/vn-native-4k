@@ -3,7 +3,10 @@
 Sharp native-resolution text, and no more minimizing when you tab out. One file, no game files changed.
 This mod is for text only: the art is not upscaled.
 
-![Text, original and mod](pictures/text.png)
+> **Languages:** ✅ English, tested with the Steam version and an English fan patch. ❔ The original Japanese should work too,
+> because the mod changes how the engine draws letters, but it is not tested.
+
+![The game with the mod, and one line enlarged: original and with the mod](pictures/compare.jpg)
 
 - **Install:** copy `version.dll` from the download next to `Bst.exe`.
 - **Uninstall:** delete `version.dll`, `BstText.ini` and `BstText.log`.

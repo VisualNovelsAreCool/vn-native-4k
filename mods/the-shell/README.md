@@ -5,9 +5,11 @@ game draws its 1280x720 composition at your monitor's resolution. All text is re
 game's own font at that resolution, and painted 2D art is upscaled with FSR 1.0 or Lanczos. It runs
 as a borderless window. No game files are changed.
 
+> **Languages:** ✅ English. ❔ Japanese and Chinese are in the same game and should work, but they are not tested.
+>
 > The game is for adults (18+). This page shows harmless pictures only.
 
-![Text, original and mod](pictures/text.png)
+![The game with the mod, and one line enlarged: original and with the mod](pictures/compare.jpg)
 
 | Feature | What you get |
 |---|---|

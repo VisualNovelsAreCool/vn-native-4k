@@ -3,7 +3,10 @@
 A drop-in `d3d9.dll` that draws the game at your screen's size, with sharp text and better upscaling for the art.
 The game files are left alone. The mod's settings file is called `RanceUpscale.ini`.
 
-> The game is for adults (18+). This page shows harmless pictures only.
+> **Languages:** ✅ English (`Rance9.exe`). ⚠️ Japanese is not tested: its exe is a different one, so sharp text would probably
+> turn itself off and only the upscaling would work.
+>
+> The game is for adults (18+).
 
 ## Modes (F9 / Shift+F9 to cycle)
 
