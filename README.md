@@ -19,7 +19,7 @@ The text is not enlarged. It is drawn again, by the game's own font.
 
 | Game | Made for | Download |
 |---|---|---|
-| **[Rance X](mods/rance-x/)** | `Rance10.exe`, English-patched | [RanceX4K.zip](../../releases/latest/download/RanceX4K.zip) |
+| **[Rance X](mods/rance-x/)** | `Rance10.exe`, 1.04 with this [English patch](https://github.com/narwalstonesun/rance10-english) | [RanceX4K.zip](../../releases/latest/download/RanceX4K.zip) |
 | **[Rance IX](mods/rance-ix/)** | `Rance9.exe`, English | [Rance9Upscale.zip](../../releases/latest/download/Rance9Upscale.zip) |
 | **[Full Metal Daemon Muramasa](mods/muramasa/)** | `muramasa_en_GOG.exe`, GOG, English, 1.04 | [MuramasaUpscale.zip](../../releases/latest/download/MuramasaUpscale.zip) |
 | **[Hentai Prison](mods/hentai-prison/)** | `HENPRI.exe`, English | [HenpriUpscale.zip](../../releases/latest/download/HenpriUpscale.zip) |
@@ -56,6 +56,8 @@ These mods were written by an AI and tried out in the games by a person. You can
 ## Good to know
 
 - Tested on one PC only: Windows 11, 3840x2160, RTX 3080.
+- Rance IX was played all the way through with the mod. Rance X is being played now. The others only got a quick look, so
+  they may still have bugs.
 - With a different version of a game, sharp text should turn itself off instead of crashing.
 - Words painted into pictures can only be upscaled, so they stay softer.
 - Antivirus programs can warn about unknown DLLs. The full source is here, and [`CHECKSUMS.txt`](CHECKSUMS.txt) has the SHA-256

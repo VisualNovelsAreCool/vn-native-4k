@@ -110,6 +110,8 @@ cap also cuts CPU use (measured: 24% to 9% of one core) while pacing stays even.
 
 ## Tested
 
+The whole game was played through with an earlier build of this mod.
+
 One PC only: Windows 11, 3840x2160 screen, RTX 3080. Dialogue, backlog, menus, battle setup and 3D battles were
 checked with an English `Rance9.exe` that already had small changes by someone else. Untouched versions of the exe are not
 tested; sharp text turns itself off if the code does not match.

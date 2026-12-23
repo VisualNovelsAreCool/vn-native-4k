@@ -75,9 +75,11 @@ Delete these files next to `Rance10.exe`; the game is then back to normal:
 
 - Words painted into pictures ("LOAD", "Shortcut", place names on maps) and words in videos can only be
   upscaled. They get cleaner, not truly sharp.
-- Sharp text was made for and tested with the English-patched `Rance10.exe`. The original Japanese exe has the same code in
-  the places the mod checks and the mod starts there, but its text has not been looked at. With a version that does not
-  match, sharp text turns itself off and text is upscaled.
+- Made with the Japanese version 1.04 and this [English patch](https://github.com/narwalstonesun/rance10-english). The patch is a
+  separate project and is not included here.
+- The exe used for testing has a few small changes of its own. The code that the sharp text uses is identical in the original
+  exe, so it should work the same there, but that has not been tried. With a version that does not match, sharp text turns
+  itself off and text is upscaled.
 - "Compare" (Insert) is close to the original look but not exact.
 - Needs Windows 10 (1809) or newer.
 
@@ -85,8 +87,8 @@ Delete these files next to `Rance10.exe`; the game is then back to normal:
 
 One PC only: Windows 11, 3840x2160 screen, RTX 3080. Title, menus, settings, story text, names, backlog, saving and
 loading with thumbnails, dungeon map, a full battle with effects, results and treasure, both openings, Alt+Enter during a
-battle, start from window mode, V-sync, squad screens with all card views. Not tested: later chapters, the ending video,
-other screen sizes, other graphics cards, the original Japanese exe.
+battle, start from window mode, V-sync, squad screens with all card views. A full playthrough is still going on. Not tested:
+the ending video, other screen sizes, other graphics cards, the original exe without changes.
 
 ## If your antivirus complains
 
