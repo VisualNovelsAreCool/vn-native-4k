@@ -42,16 +42,20 @@ The mods here are built with [llvm-mingw](https://github.com/mstorsjo/llvm-mingw
 ### 1. Explain the goal
 
 ```text
-I want a mod for [game]. My test copy is in [folder]. The game runs at [1280x720] and my screen is [3840x2160].
+I want a mod for [game]. My test copy is in [folder]. The game runs at [1280x720]
+and my screen is [3840x2160].
 
-Make one DLL next to the game's exe, so the game itself draws at my screen's resolution. No overlay, and no tool that
-enlarges the finished picture. Draw the text again with the game's own font, so it is really sharp. Upscale the art with
-FSR 1.0. Reading and skipping must stay as fast as before.
+Make one DLL next to the game's exe, so the game itself draws at my screen's
+resolution. No overlay, and no tool that enlarges the finished picture. Draw the
+text again with the game's own font, so it is really sharp. Upscale the art with FSR
+1.0. Reading and skipping must stay as fast as before.
 
-Don't change any game file. Work only in the test copy, back up my saves first and never save over them.
+Don't change any game file. Work only in the test copy, back up my saves first and
+never save over them.
 
-Read ai-playbook.md and the source in [closest mod] first. Don't build the mod yet. Tell me the engine, 32 or 64 bit, which
-graphics DLL the game uses, and what you think is possible.
+Read ai-playbook.md and the source in [closest mod] first. Don't build the mod yet.
+Tell me the engine, 32 or 64 bit, which graphics DLL the game uses, and what you
+think is possible.
 ```
 
 Say "drawn at 4K", not "upscaled". Those are two different jobs, and the AI will do the one you name.
@@ -59,8 +63,9 @@ Say "drawn at 4K", not "upscaled". Those are two different jobs, and the AI will
 ### 2. Let it look
 
 ```text
-Build a probe first: a DLL that changes nothing and only logs. I want to know which canvas sizes the game creates, how each
-letter gets to the graphics card, and what the last step to the screen is. Then run the game, read the log and explain it.
+Build a probe first: a DLL that changes nothing and only logs. I want to know which
+canvas sizes the game creates, how each letter gets to the graphics card, and what
+the last step to the screen is. Then run the game, read the log and explain it.
 ```
 
 This decides everything after it. Examples from these mods:
@@ -75,8 +80,8 @@ This decides everything after it. Examples from these mods:
 ### 3. Get one visible change
 
 ```text
-Now replace only the last step to the screen with an FSR 1.0 filter, and add a key that switches between the original look and
-the mod. Nothing else yet.
+Now replace only the last step to the screen with an FSR 1.0 filter, and add a key
+that switches between the original look and the mod. Nothing else yet.
 ```
 
 If this works, the game accepts the mod. The compare key is useful until the very end.
@@ -84,8 +89,9 @@ If this works, the game accepts the mod. The compare key is useful until the ver
 ### 4. Enlarge the canvas
 
 ```text
-Now create the game's canvases at my screen's size and keep telling the game the old sizes. Check the title screen, story
-text, menus, and saving and loading. Mouse clicks must still land in the right place.
+Now create the game's canvases at my screen's size and keep telling the game the old
+sizes. Check the title screen, story text, menus, and saving and loading. Mouse
+clicks must still land in the right place.
 ```
 
 Edges and 3D scenes get sharp here. Text is still soft.
@@ -93,9 +99,10 @@ Edges and 3D scenes get sharp here. Text is still soft.
 ### 5. Draw the text again
 
 ```text
-Now the text. First list every way this game draws text, and tell me which words are real text and which are painted into
-pictures. Then hook the function that makes one letter, draw the same letter at the bigger size, and use that one. Keep the
-spacing, line breaks, outline, shadow and colours exactly as they were.
+Now the text. First list every way this game draws text, and tell me which words are
+real text and which are painted into pictures. Then hook the function that makes one
+letter, draw the same letter at the bigger size, and use that one. Keep the spacing,
+line breaks, outline, shadow and colours exactly as they were.
 ```
 
 This is the hard part, so expect a few rounds. Painted words, such as logos and some buttons, can only be upscaled.
@@ -103,8 +110,8 @@ This is the hard part, so expect a few rounds. Painted words, such as logos and 
 ### 6. Make it fast
 
 ```text
-Skipping text must be as fast as without the mod. Measure the slowest frame. Keep finished letters in memory, and prepare new
-ones in the background.
+Skipping text must be as fast as without the mod. Measure the slowest frame. Keep
+finished letters in memory, and prepare new ones in the background.
 ```
 
 In Rance IX the slowest frame went from about 1 second to about 10 milliseconds this way.
@@ -117,8 +124,9 @@ change, because fixing one screen can break another.
 ### 8. Extras and wrapping up
 
 ```text
-Add a key to turn the messages on and off, and skip the logos at the start. Then write down what you learned about this engine
-in a file, so I can give it to you for the next game.
+Add a key to turn the messages on and off, and skip the logos at the start. Then
+write down what you learned about this engine in a file, so I can give it to you for
+the next game.
 ```
 
 That last file saves the most time. The first mod took over three hours, a later one less than one.
@@ -143,8 +151,9 @@ helps. "The text is broken" doesn't. These are problems that really came up:
 If the same bug keeps coming back:
 
 ```text
-Don't guess again. Make the mod log everything it sees on this screen, why it skips it, and save the unknown pictures as files.
-I'll go there once, then you read the log.
+Don't guess again. Make the mod log everything it sees on this screen, why it skips
+it, and save the unknown pictures as files. I'll go there once, then you read the
+log.
 ```
 
 ## Start from the closest mod
