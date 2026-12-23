@@ -13,11 +13,7 @@ A drop-in mod: one file, `d3d11.dll`, next to `Rance10.exe`. No game file is cha
 
 ![Title screen, original and mod](pictures/title.png)
 
-![Battle cards, original and mod](pictures/cards.png)
-
 ![Skill cards, original and mod](pictures/skills.png)
-
-![Portrait, original and mod](pictures/portrait.png)
 
 ## Install
 

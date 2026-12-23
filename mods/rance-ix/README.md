@@ -1,7 +1,8 @@
-# RanceUpscale: upscaling mod for Rance IX
+# Rance IX in 4K (Rance9Upscale)
 
 A drop-in `d3d9.dll` that draws the game at your screen's size, with sharp text and better upscaling for the art.
-The game files are left alone.
+The game files are left alone. The mod's settings file is called `RanceUpscale.ini`.
+
 > The game is for adults (18+). This page shows harmless pictures only.
 
 ## Modes (F9 / Shift+F9 to cycle)

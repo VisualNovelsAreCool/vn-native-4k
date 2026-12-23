@@ -5,7 +5,7 @@ import glob, hashlib, os, subprocess, sys, tempfile, zipfile
 import pefile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MODS = {"rance-x": ("RanceX4K", "d3d11.dll"), "rance-ix": ("RanceUpscale", "d3d9.dll"),
+MODS = {"rance-x": ("RanceX4K", "d3d11.dll"), "rance-ix": ("Rance9Upscale", "d3d9.dll"),
         "muramasa": ("MuramasaUpscale", "d3d11.dll"), "hentai-prison": ("HenpriUpscale", "d3d11.dll"),
         "the-shell": ("ShellUpscale", "d3d11.dll"), "rewrite-plus": ("RewriteUpscale", "d3d9.dll"),
         "black-sheep-town": ("BstText", "version.dll")}
