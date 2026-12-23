@@ -6,7 +6,13 @@ The game files are left alone. The mod's settings file is called `RanceUpscale.i
 > **Languages:** ✅ English (`Rance9.exe`). ⚠️ Japanese is not tested: its exe is a different one, so sharp text would probably
 > turn itself off and only the upscaling would work.
 >
-> The game is for adults (18+).
+> The game is for adults (18+). This page shows harmless pictures only.
+
+![A scene near the start, and one line enlarged: original and with the mod](pictures/compare.jpg)
+
+![The same place a bit later, and a face enlarged, original and with the mod](pictures/art.jpg)
+
+*A new game. "Original" is the game without the mod. Text gets sharp. Art gets cleaner edges, but no new detail.*
 
 ## Modes (F9 / Shift+F9 to cycle)
 

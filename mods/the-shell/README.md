@@ -67,6 +67,9 @@ program. The build was then tried in the game for a few minutes: loading a save,
 map screen and switching the filter. No black pictures or other problems showed up, but none of the pictures seen is
 known to be one the old build got wrong.
 
+**Version 1.1** has a small rounding fix for the same kind of bug that broke a portrait in Hentai Prison. It was never seen in this
+game. With the new build, only the start up to the title screen was checked.
+
 ## If your antivirus complains
 
 Windows or your antivirus may warn about a small unknown DLL that a game loads. Compare the SHA-256 of your download with

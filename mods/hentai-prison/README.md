@@ -5,11 +5,13 @@ A drop-in `d3d11.dll` for **Hentai Prison (HENPRI.exe, Artemis engine, 64-bit)**
 font at that resolution, and painted 2D art is upscaled with FSR 1.0 or Lanczos. It runs as a
 borderless window. No game files are changed.
 
-> **Languages:** ✅ English. ❔ Japanese and Chinese are in the same game and should work, but they are not tested.
+> **Languages:** ✅ English. ❔ Chinese is in the same game and should work, but is not tested. The tested version has no Japanese.
 >
 > The game is for adults (18+). This page shows harmless pictures only.
 
 ![The game with the mod, and one line enlarged: original and with the mod](pictures/compare.jpg)
+
+*From the first minutes of a new game. The background moves in this scene, so it is not the same in both.*
 
 | Feature | What you get |
 |---|---|
@@ -65,6 +67,9 @@ The newest build also contains a fix for solid pictures that could turn black. T
 program. The build was then tried in the game for a few minutes: loading a save, story text, backlog, settings, the
 filter and the compare key. No black pictures or other problems showed up, but none of the pictures seen is known to
 be one the old build got wrong.
+
+**Fixed in version 1.1:** the portrait of the main character had no eyes and a hole around the mouth on a 4K screen. The same
+scene was checked again with the new build.
 
 ## If your antivirus complains
 

@@ -61,6 +61,8 @@ These are lessons from the seven mods in [`mods/`](../mods/). Read the source of
 
 - From the first day, log every texture that looks like text but didn't match, and why. Save the unknown ones as pictures and
   look at them all on one sheet.
+- Round sizes, never cut them off. 424 pixels became 1018 at 4K, came back as 1017.9999 and was cut to 1017. The copy then failed
+  without any error, and a portrait lost its eyes. Turn on the Direct3D debug layer to see such errors.
 - Compare your letter positions with the original pixels in numbers, not by eye.
 - Judge sharpness on a full-size screenshot. Scaled-down ones hide the difference.
 - After every change, check the same list: title, story text, backlog, menus, choices, save and load, skipping, window and

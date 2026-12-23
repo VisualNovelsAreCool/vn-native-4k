@@ -1005,7 +1005,8 @@ static bool ScaledCopy(ID3D11Resource* dst, TexInfo* td, UINT dx, UINT dy, ID3D1
     UINT bx = box ? box->left : 0, by = box ? box->top : 0;
     UINT bw = box ? box->right - box->left : sw, bh = box ? box->bottom - box->top : sh;
     EnsureOwnViews(ts, src);
-    float spw = sw * ts->fx + 2 * ts->ox, sph = sh * ts->fy + 2 * ts->oy;
+    // rounded: 424 * (1018 / 424) can come out as 1017.9999, and a copy with the wrong size silently does nothing
+    float spw = roundf(sw * ts->fx + 2 * ts->ox), sph = roundf(sh * ts->fy + 2 * ts->oy);
     if (!ts->scaledRT) { spw = (float)sw; sph = (float)sh; }
     ID3D11ShaderResourceView* srcSrv = ts->ownSrv;
     if (!srcSrv) {

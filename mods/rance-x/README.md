@@ -99,6 +99,9 @@ loading with thumbnails, dungeon map, a full battle with effects, results and tr
 battle, start from window mode, V-sync, squad screens with all card views. A full playthrough is still going on. Not tested:
 the ending video, other screen sizes, other graphics cards, the original exe without changes.
 
+**Version 1.1** has a small rounding fix for the same kind of bug that broke a portrait in Hentai Prison. It was never seen in this
+game. With the new build, only the start up to the title screen was checked.
+
 ## If your antivirus complains
 
 Windows or your antivirus may warn about a small unknown DLL that a game loads. Compare the SHA-256 of your download with

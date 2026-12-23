@@ -30,9 +30,9 @@ With these mods:
 
 ## More examples
 
-<img src="mods/rance-x/pictures/adventure.jpg" alt="Rance X, first adventure. Two spots enlarged: soft in the original, sharp with the mod." width="830">
+<img src="mods/rance-ix/pictures/compare.jpg" alt="Rance IX, near the start. One line enlarged: soft in the original, sharp with the mod." width="830">
 
-<sub>Rance X, a new game</sub>
+<sub>Rance IX, a new game</sub>
 
 <img src="mods/muramasa/pictures/compare.jpg" alt="Full Metal Daemon Muramasa, first scene. Text and a helmet enlarged, original and with the mod." width="830">
 
@@ -47,16 +47,17 @@ More pictures are on the page of each game.
 | **[Rance X](mods/rance-x/)** | ✅ 1.04 with this [English patch](https://github.com/narwalstonesun/rance10-english) | ❔ should work | playing now | [RanceX4K.zip](../../releases/latest/download/RanceX4K.zip) |
 | **[Rance IX](mods/rance-ix/)** | ✅ `Rance9.exe` | ⚠️ text may stay soft | **whole game** | [Rance9Upscale.zip](../../releases/latest/download/Rance9Upscale.zip) |
 | **[Full Metal Daemon Muramasa](mods/muramasa/)** | ✅ GOG 1.04 | ❌ not made for it | quick look | [MuramasaUpscale.zip](../../releases/latest/download/MuramasaUpscale.zip) |
-| **[Hentai Prison](mods/hentai-prison/)** | ✅ `HENPRI.exe` | ❔ should work | quick look | [HenpriUpscale.zip](../../releases/latest/download/HenpriUpscale.zip) |
+| **[Hentai Prison](mods/hentai-prison/)** | ✅ `HENPRI.exe` | ❌ not in this version | quick look | [HenpriUpscale.zip](../../releases/latest/download/HenpriUpscale.zip) |
 | **[The Shell Part I: Inferno](mods/the-shell/)** | ✅ GOG | ❔ should work | quick look | [ShellUpscale.zip](../../releases/latest/download/ShellUpscale.zip) |
 | **[Rewrite+](mods/rewrite-plus/)** | ✅ Steam with the [Salvation Project](https://www.ayin-yesh.org/rpdownload) | ⚠️ text may stay soft | quick look | [RewriteUpscale.zip](../../releases/latest/download/RewriteUpscale.zip) |
 | **[BLACK SHEEP TOWN](mods/black-sheep-town/)** | ✅ Steam with an English fan patch | ❔ should work | quick look | [BstText.zip](../../releases/latest/download/BstText.zip) |
 
 ✅ tested · ❔ not tested, but there is a good reason to think it works · ⚠️ not tested, sharp text probably turns itself off ·
-❌ don't expect it to work
+❌ don't expect it to work, or not in the game
 
 - **Rance X:** the code the mod needs is the same in the Japanese exe.
-- **Hentai Prison, The Shell:** all languages, Chinese too, are in the same game, so the mod is loaded either way.
+- **Hentai Prison:** the tested version offers English and Chinese, no Japanese. Chinese should work, but is not tested.
+- **The Shell:** all languages, Chinese too, are in the same game, so the mod is loaded either way.
 - **Rewrite+:** made for the **Salvation Project version**. That patch doesn't change the exe, so plain English Steam should work
   too, but that is not tested.
 - **BLACK SHEEP TOWN:** the mod changes how the game engine draws letters, not one language.
@@ -98,6 +99,8 @@ Rewrite+.
 
 **Install:** copy the DLL from the zip next to the game's exe and start the game. If a DLL with that name is already there,
 keep a copy of it first.<br>
+**Screen mode:** use full screen in Rance IX and Rewrite+, they are not in 4K in a small window. In Muramasa, keep "Windowed" in
+the launcher, the mod makes it full screen by itself.<br>
 **Remove:** delete the DLL and the files with the mod's name. No game file is changed.<br>
 **Keys and settings:** on the page of each game.
 
@@ -130,8 +133,8 @@ These mods were written by an AI and tried out in the games by a person. You can
 
 - Tested on one PC only: Windows 11, 3840x2160, RTX 3080.
 - With a different version of a game, sharp text should turn itself off instead of crashing.
-- "Original" in the pictures is the game without the mod for Rance X, Muramasa and BLACK SHEEP TOWN. For Hentai Prison, The
-  Shell and Rewrite+ it is the mod's own compare key, which is very close to it.
+- "Original" in the pictures is the game without the mod for Rance X, Rance IX, Muramasa and BLACK SHEEP TOWN. For
+  Hentai Prison, The Shell and Rewrite+ it is the mod's own compare key, which is very close to it.
 - Antivirus programs can warn about unknown DLLs. The full source is here, and [`CHECKSUMS.txt`](CHECKSUMS.txt) has the SHA-256
   of every download.
 
